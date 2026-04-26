@@ -1,51 +1,77 @@
-## Muhammad Hamza Khalid
-**Backend & AI Software Engineer** — Karachi, Pakistan
+# Muhammad Hamza Khalid
+### Backend & AI Software Engineer — Karachi, Pakistan
+
+Backend & AI Software Engineer with hands-on experience shipping production-grade REST APIs, microservices, and cloud-based systems — owning backend architecture, database design, and third-party integrations while collaborating with frontend and product teams. Passionate about building scalable SaaS products, AI-powered backends, and real-world systems that solve real problems.
 
 ---
 
-Backend-focused Software Engineer with approximately 3 years of experience designing and scaling REST APIs, microservices, and cloud-based backend systems using Node.js, Java, and Python. Experienced in LLM/Generative AI integration, JWT/OAuth authentication, and session-based chatbots. Currently working on production-grade AI workflows, cloud infrastructure, and container orchestration with Docker and Kubernetes.
+### What I Build
+- **AI-powered backend systems** — LLM integration, RAG pipelines, vector databases, session-based chatbots
+- **Multi-tenant SaaS platforms** — subscription management, Stripe billing, role-based access
+- **REST APIs & Microservices** — Node.js, FastAPI, Spring Boot, scalable architecture
+- **Mobile applications** — React Native cross-platform, native Android with Java
+- **Cloud infrastructure** — AWS S3/RDS, Google Cloud, Heroku, async processing with Celery
 
 ---
 
-### Currently working on
-- AI-powered backend services with LLM/Generative AI integration
-- Cloud-based systems on AWS and Google Cloud
-- Containerized deployments with Docker and Kubernetes
+### Currently Exploring
+- Container orchestration with **Docker & Kubernetes**
+- **Agentic AI** workflows and autonomous backend systems
 
-### Open to collaborating on
-- Backend-heavy full-stack projects
-- Open-source work in Java, Node.js, or cloud infrastructure
+---
 
-### Ask me about
-- Building and scaling REST APIs with Node.js and Spring Boot
-- JWT/OAuth authentication and authorization
-- Integrating MySQL, PostgreSQL, and MongoDB
-- LLM integration and AI workflow automation
+### Open to Collaborating On
+- Backend-heavy SaaS projects
+- AI/LLM integration and automation pipelines
+- Open-source work in Node.js, Python, or Java
+
+---
+
+### Ask Me About
+- Building and scaling REST APIs with **Node.js**, **FastAPI**, or **Spring Boot**
+- **RAG pipelines**, vector search, and LLM integration
+- **JWT/OAuth** authentication and authorization
+- Integrating **MySQL**, **PostgreSQL**, and **MongoDB**
+- **Stripe** payments, webhooks, and subscription systems
+- **React Native** and native **Android (Java)** development
 
 ---
 
 ### Tech Stack
 
-**Languages:** JavaScript, Java, Python, HTML, CSS
+**Languages:** Python, JavaScript, Java, HTML, CSS
 
-**Frameworks:** Node.js, Express.js, FastAPI, Spring Boot, Angular
+**Frameworks:** Node.js, Express.js, FastAPI, Spring Boot, Angular, React Native
 
-**AI & Tooling:** OpenAI, Google Gemini, Agentic AI, RAG, LLM integration
+**AI & ML:** OpenAI, Google Gemini, RAG, pgvector, Vector Databases, LLM Integration, Generative AI, Agentic AI, Embeddings
 
 **Databases:** MySQL, PostgreSQL, MongoDB, Redis
 
-**Cloud & DevOps:** AWS (S3, RDS), Google Cloud, Docker, Kubernetes, Heroku, GitHub Actions
+**Cloud & DevOps:** AWS S3/RDS, Google Cloud, Heroku, Celery, Docker (learning), Kubernetes (learning)
 
-**Auth & Payments:** JWT, OAuth (Google, Apple), Stripe
+**Auth & Payments:** JWT, OAuth 2.0 (Google, Apple), Stripe, Webhooks, GoHighLevel CRM
+
+---
+
+### Featured Projects
+
+**[Veloce](https://getveloce.com)** — AI-Powered Lead Conversion SaaS
+> Multi-tenant B2B SaaS platform with hybrid RAG (HNSW + tsvector + Reciprocal Rank Fusion), 50+ APIs, 1,000+ tenant architecture, Stripe billing, and a white-label embed system. Built with Python, FastAPI, PostgreSQL, Redis, Celery, OpenAI.
+
+**[Vantageous.ai](https://vantageous.ai)** — AI Campaign Creation Platform
+> Campaign platform serving 500+ users with 40,000+ interactions, Google Gemini image generation, and real-time analytics dashboard. Built with Python, FastAPI, MySQL, Celery, OpenAI.
+
+**[The Heroic Stoic](https://theheroicstoic.com)** — Multilingual AI Chatbot
+> Multilingual AI chatbot with Hume voice agent, end-to-end encrypted storage, PDF delivery, and Stripe billing. Boosted user engagement by 45%. Built with Node.js, Express.js, OpenAI, Stripe.
 
 ---
 
 ### GitHub Stats
 
-![Stats](https://github-readme-stats.vercel.app/api?username=mhamza24&theme=dark&hide_border=true&include_all_commits=true)
+![Stats](https://github-readme-stats.vercel.app/api?username=mhamza24&theme=dark&hide_border=true&include_all_commits=true&count_private=true)
 ![Streak](https://github-readme-streak-stats.herokuapp.com/?user=mhamza24&theme=dark&hide_border=true)
 ![Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mhamza24&theme=dark&hide_border=true&layout=compact)
 
 ---
 
-[LinkedIn](https://www.linkedin.com/in/muhammadhamzakhalid248/) · [Email](mailto:muhammadhamzakhalid24@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/muhammadhamzakhalid248/) · [Email](mailto:muhammadhamzakhalid24@gmail.com) · [Veloce](https://getveloce.com)
